@@ -71,8 +71,11 @@ models:
   - name: opencode/hy3-free
     provider: opencode
 
+  - name: opencode/muse-spark-1.3-contributor-free
+    provider: opencode
+
   - name: opencode-go/glm-5.3-flash
     provider: opencode
 
-  - name: opencode/muse-spark-1.3-contributor-free
+  - name: opencode-go/deepseek-v4.1-flash
     provider: opencode
