@@ -44,6 +44,9 @@ models:
   - name: glm-5.2:free
     provider: openrouter
 
+  - name: amazon/ergo-1.0
+    provider: openrouter
+
   - name: gemini-3-flash-preview
     provider: google
 
@@ -61,6 +64,9 @@ models:
 
   - name: openrouter/z-ai/glm-5.2:free
     provider: opencode # note: this is proxied tru opencode
+
+  - name: openrouter/amazon/ergo-1.0
+    provider: opencode
 
   - name: opencode/big-pickle
     provider: opencode
